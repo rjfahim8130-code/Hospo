@@ -1,12 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:background="#0D0D0D">
 
-    <!-- Top bar -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="56dp"
@@ -26,50 +24,29 @@
 
         <ImageButton
             android:id="@+id/btnSearch"
-            android:layout_width="44dp"
-            android:layout_height="44dp"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
             android:background="?attr/selectableItemBackgroundBorderless"
             android:src="@android:drawable/ic_menu_search"
-            android:contentDescription="Search"
-            android:scaleType="centerInside" />
-
-        <ImageButton
-            android:id="@+id/btnFavorites"
-            android:layout_width="44dp"
-            android:layout_height="44dp"
-            android:background="?attr/selectableItemBackgroundBorderless"
-            android:src="@android:drawable/btn_star_big_off"
-            android:contentDescription="Favorites"
-            android:scaleType="centerInside" />
-
-        <ImageButton
-            android:id="@+id/btnHistory"
-            android:layout_width="44dp"
-            android:layout_height="44dp"
-            android:background="?attr/selectableItemBackgroundBorderless"
-            android:src="@android:drawable/ic_menu_recent_history"
-            android:contentDescription="History"
-            android:scaleType="centerInside" />
+            android:contentDescription="Search" />
 
         <ImageButton
             android:id="@+id/btnRefresh"
-            android:layout_width="44dp"
-            android:layout_height="44dp"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
             android:background="?attr/selectableItemBackgroundBorderless"
             android:src="@android:drawable/ic_menu_rotate"
-            android:contentDescription="Refresh"
-            android:scaleType="centerInside" />
+            android:contentDescription="Refresh" />
     </LinearLayout>
 
-    <!-- Search bar (hidden by default) -->
     <EditText
         android:id="@+id/etSearch"
         android:layout_width="match_parent"
-        android:layout_height="44dp"
+        android:layout_height="wrap_content"
         android:layout_margin="8dp"
         android:background="#1A1A1A"
         android:hint="Search videos..."
-        android:paddingHorizontal="12dp"
+        android:padding="12dp"
         android:textColor="#FFFFFF"
         android:textColorHint="#666666"
         android:textSize="14sp"
@@ -99,7 +76,7 @@
         android:layout_height="0dp"
         android:layout_weight="1"
         android:gravity="center"
-        android:text="No videos found\nGrant storage permission"
+        android:text="No videos found"
         android:textColor="#666666"
         android:textSize="16sp"
         android:visibility="gone" />
