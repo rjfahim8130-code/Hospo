@@ -1,0 +1,18 @@
+IMPORTANT - MPV Native Libraries
+
+This project uses mpv-android engine.
+The prebuilt native libraries (.aar) are NOT included in this ZIP because they are large.
+
+You must download them:
+
+1. Go to: https://github.com/SunnyVishnu3/mpvlibAndroid/releases/latest
+   (or check the original Nosved Player documentation for the exact source they use)
+
+2. Download the mpvlib.aar (or equivalent)
+
+3. Place it inside:
+   MasterPlayer-Phase1-Base/app/libs/mpvlib.aar
+
+4. Then sync Gradle and build.
+
+Without this file the project will not compile.
