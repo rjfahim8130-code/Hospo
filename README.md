@@ -1,22 +1,11 @@
-# Master Player - Part 03 (Larger Package)
+# Master Player - Part 04
 
-This package contains:
+## New in this version
+- Open video from device (folder icon)
+- Double-tap left/right = ±10 seconds
+- Horizontal swipe = Seek
+- Vertical swipe left = Brightness indicator
+- Vertical swipe right = Volume indicator
+- Custom bottom controls
 
-- Complete basic project structure
-- Custom player controls (Play/Pause + Slider)
-- Multiple utility classes prepared for gestures and time formatting
-- Gradle wrapper jar
-- GitHub Actions workflow
-- Material 3 + Media3 (ExoPlayer) setup
-
-## Goal
-Gradually build toward MX Player / MAX Player level experience:
-- Smooth gestures
-- Clean controls
-- Good library
-- Casting support
-- Offline power features
-
-## How to use
-Push this on top of previous parts (or as fresh start if needed).
-Next parts will add real video loading from storage and gesture system.
+Next: real brightness/volume control + better progress timer + PiP button

@@ -6,8 +6,5 @@ import androidx.compose.runtime.Composable
 
 @Composable
 fun MasterPlayerTheme(content: @Composable () -> Unit) {
-    MaterialTheme(
-        colorScheme = darkColorScheme(),
-        content = content
-    )
+    MaterialTheme(colorScheme = darkColorScheme(), content = content)
 }
